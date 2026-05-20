@@ -1,0 +1,45 @@
+project_name: industrial_multi_type_demo
+random_seed: 20260520
+sample_size: 240
+image_count: 18
+output_formats:
+  - csv
+  - jsonl
+scenarios:
+  - name: equipment_manufacturing
+    display_name: 装备制造设备运行
+    abnormal_ratio: 0.18
+    sensors:
+      - temperature
+      - vibration
+      - current
+      - spindle_speed
+    defect_types:
+      - scratch
+      - crack
+      - stain
+  - name: energy_power
+    display_name: 能源电力设备状态
+    abnormal_ratio: 0.14
+    sensors:
+      - voltage
+      - current
+      - load
+      - transformer_temperature
+    defect_types:
+      - hotspot
+      - corrosion
+      - oil_leak
+  - name: production_scheduling
+    display_name: 工业生产调度
+    abnormal_ratio: 0.12
+    sensors:
+      - throughput
+      - queue_length
+      - energy_consumption
+      - downtime_minutes
+    defect_types:
+      - bottleneck
+      - delay
+      - overload
+
